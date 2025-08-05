@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon --watch \"srcts/\" -e \"ts,json\" --exec \"ts-node\" srcts/index.ts",
+    "dev": "nodemon --watch \"srcts/\" -e \"ts, json\" --exec \"ts-node srcts/index.ts\"", 
     "build": "tsc",
     "prod": "npm run build && node outjs/index.js",
     "start": "node outjs/index.js",
